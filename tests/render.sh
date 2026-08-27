@@ -277,9 +277,19 @@ fi
 
 # The README embeds captures straight from the latest release, so a rename here
 # would blank it silently. Check the names it expects were actually produced.
+#
+# Captures are named after the version they were rendered against, and the
+# release only ever publishes the stable ones. A beta run produces
+# overview-beta-*.png and has nothing to say about the stable names, so it skips
+# any asset naming a version other than its own.
 missing=0
 while read -r asset; do
   [[ -n "$asset" ]] || continue
+  if [[ "$asset" =~ -(stable|beta|dev|[0-9][0-9.]*)- ]] &&
+    [[ "$asset" != *"-${HA_VERSION}-"* ]]; then
+    echo "    skipping ${asset} (not this run's Home Assistant version)"
+    continue
+  fi
   if [[ ! -f "$OUT_DIR/$asset" ]]; then
     echo "error: README embeds ${asset}, which this run did not produce" >&2
     missing=$((missing + 1))
