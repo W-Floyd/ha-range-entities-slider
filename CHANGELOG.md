@@ -10,6 +10,8 @@ promotes that section to the new version and refuses to run if it is empty.
 
 ## [Unreleased]
 
+## [1.1.1] - 2026-12-06
+
 ### Fixed
 
 - The render checks run against Home Assistant 2026.12 again. It removed
@@ -311,7 +313,8 @@ promotes that section to the new version and refuses to run if it is empty.
   `[Unreleased]` section to the new version and `just release` publishes it as
   the GitHub release notes.
 
-[unreleased]: https://github.com/W-Floyd/ha-range-entities-slider/compare/v1.1.0...HEAD
+[unreleased]: https://github.com/W-Floyd/ha-range-entities-slider/compare/v1.1.1...HEAD
+[1.1.1]: https://github.com/W-Floyd/ha-range-entities-slider/compare/v1.1.0...v1.1.1
 [1.1.0]: https://github.com/W-Floyd/ha-range-entities-slider/compare/v1.0.4...v1.1.0
 [1.0.4]: https://github.com/W-Floyd/ha-range-entities-slider/compare/v1.0.3...v1.0.4
 [1.0.3]: https://github.com/W-Floyd/ha-range-entities-slider/compare/v1.0.2...v1.0.3
