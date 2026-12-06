@@ -10,6 +10,13 @@ promotes that section to the new version and refuses to run if it is empty.
 
 ## [Unreleased]
 
+### Fixed
+
+- The render checks run against Home Assistant 2026.12 again. It removed
+  `lovelace: mode`, so the test dashboard is now a YAML dashboard at
+  `/render-test` and resources load through `resource_mode: yaml`; the card
+  itself is unchanged.
+
 ## [1.1.0] - 2026-08-18
 
 ### Added
