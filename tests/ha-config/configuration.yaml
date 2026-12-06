@@ -226,7 +226,12 @@ input_number:
     unit_of_measurement: "%"
 
 lovelace:
-  mode: yaml
+  resource_mode: yaml
+  dashboards:
+    render-test:
+      mode: yaml
+      title: Render Test
+      filename: ui-lovelace.yaml
   # Written by tests/render.sh, so the Material You utilities module is only
   # registered when it has actually been downloaded.
   resources: !include resources.yaml

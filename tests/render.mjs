@@ -781,7 +781,7 @@ try {
       );
     });
 
-    await page.goto(`${HA_URL}/lovelace/0`, { waitUntil: "domcontentloaded" });
+    await page.goto(`${HA_URL}/render-test/0`, { waitUntil: "domcontentloaded" });
 
     // Playwright's css engine pierces open shadow roots, so the row is
     // reachable without walking the frontend's element tree by hand.
@@ -1812,7 +1812,7 @@ try {
           continue;
         }
         await setTheme(token, theme);
-        await page.goto(`${HA_URL}/lovelace/0`, {
+        await page.goto(`${HA_URL}/render-test/0`, {
           waitUntil: "domcontentloaded",
         });
 
@@ -1978,7 +1978,7 @@ try {
             { url: HA_URL, value: token },
           );
           const zoomPage = await zoomContext.newPage();
-          await zoomPage.goto(`${HA_URL}/lovelace/0`, {
+          await zoomPage.goto(`${HA_URL}/render-test/0`, {
             waitUntil: "domcontentloaded",
           });
           await zoomPage.locator("range-entity-row").first().waitFor({
